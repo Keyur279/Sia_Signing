@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "sia_signer.h": "c",
+        "sia_parser.h": "c"
+    }
+}
